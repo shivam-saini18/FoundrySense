@@ -417,7 +417,7 @@ if __name__ == "__main__":
 
         payload = {
             "scenario": scen_name,
-            "disclaimer": "Simulated plant telemetry calibrated to BEE-anchored baseline (1t furnace, Rs 7.32/kWh) — 4-week silent baseline replaces assumptions in pilot.",
+            "disclaimer": "Simulated plant telemetry on a 1t furnace (2,400 t/yr, Rs 7.32/kWh). Baseline is a modeled assumption, not validated on live furnace data. A 4-week silent baseline replaces assumptions in the pilot.",
             "baseline_summary": {
                 "baseline_sec_kwh_per_t": baseline_avg_sec,
                 "r_squared": baseline_model["r_squared"],

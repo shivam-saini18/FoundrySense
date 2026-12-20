@@ -1,6 +1,6 @@
 {
   "scenario": "normal",
-  "disclaimer": "Simulated plant telemetry calibrated to BEE-anchored baseline (1t furnace, Rs 7.32/kWh) \u2014 4-week silent baseline replaces assumptions in pilot.",
+  "disclaimer": "Simulated plant telemetry on a 1t furnace (2,400 t/yr, Rs 7.32/kWh). Baseline is a modeled assumption, not validated on live furnace data. A 4-week silent baseline replaces assumptions in the pilot.",
   "baseline_summary": {
     "baseline_sec_kwh_per_t": 697.2,
     "r_squared": 0.9,
