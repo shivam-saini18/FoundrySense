@@ -512,7 +512,7 @@ export default function App() {
                   {data.summary_totals.annualized_co2_tonnes} tCO₂ / yr
                 </div>
                 <span className="text-[11px] text-slate-400">
-                  CEA Grid Factor: 0.710 kgCO₂/kWh
+                  30-seed median: {data.monte_carlo_30_seed.central_median.annual_co2_t} tCO₂/yr @ 0.710 kgCO₂/kWh
                 </span>
               </div>
 
