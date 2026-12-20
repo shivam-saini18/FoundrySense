@@ -484,6 +484,7 @@ export default function App() {
         {/* TAB 3: OWNER M&V LEDGER & SCOPE 2 REPORT */}
         {activeTab === 'owner' && (
           <div className="space-y-6">
+            <p className="hidden print:block text-xs font-semibold p-2 mb-2" style={{ color: '#000', border: '1px solid #b45309' }}>Simulated data, 1t furnace, 2,400 t/yr, Rs 7.32/kWh. Not validated on live furnace data.</p>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
               <div className="bg-slate-900 border border-slate-800 rounded-2xl p-4 print-card">
                 <span className="text-xs text-slate-400">Verified SEC Saving (This 8-Day Replay)</span>
