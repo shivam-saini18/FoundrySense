@@ -41,3 +41,6 @@ The 24/24 heat-segmentation match and the baseline fit (R² = 0.90) show that th
 To regenerate the simulation data:
 
     python scripts/foundrysense_engine.py
+## Documentation
+
+- Pilot and validation plan (draft): [docs/PILOT_PLAN.md](docs/PILOT_PLAN.md)
